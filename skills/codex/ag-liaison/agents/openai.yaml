@@ -1,0 +1,7 @@
+interface:
+  display_name: "AG Three-Party Liaison"
+  short_description: "Collaborate with Google Antigravity and the User"
+  default_prompt: "Use $ag-liaison to collaborate with Google Antigravity (AG) and the User on this project."
+
+policy:
+  allow_implicit_invocation: true
